@@ -21,7 +21,7 @@ categories = ["algorithms", "mathematics", "science"]
 
 [dependencies]
 ndarray = { version = "0.17" }
-kodama = "0.2"
+kodama = "0.3"
 thiserror = "2"
 
 linfa = { version = "0.8.1", path = "../.." }
