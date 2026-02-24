@@ -37,5 +37,5 @@ linfa-datasets = { version = "0.8.1", path = "../../datasets", features = [
     "winequality",
     "diabetes",
 ] }
-rand_xoshiro = "0.6"
+rand_xoshiro = "0.8"
 approx = "0.5"
